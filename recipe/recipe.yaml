@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "0.3.0"
+  version: "0.3.1"
 
 package:
   name: spml
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spml/spml-${{ version }}.tar.gz
-  sha256: ce546bae54f7373422a50c5769d7598a02615f2d6269cd4fbfbb8445da6a2286
+  sha256: 7286ed357b2067c8ff4f121cd2b228168a238a1e3de09edc708266df3527e246
 
 build:
   number: 0
